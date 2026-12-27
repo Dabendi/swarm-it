@@ -1,6 +1,6 @@
 # Delegation Templates & Verification Checklists
 
-Load this reference when drafting complex subagent briefs, independent verifier rubrics, or deterministic batch runners.
+Load this reference when drafting complex subagent briefs, independent verifier rubrics, or peer approval requests.
 
 ---
 
@@ -18,25 +18,25 @@ Use this structure whenever spawning a worker so it never has to guess unstated 
 - Do NOT touch: <explicit out-of-scope files or systems>
 
 ### Execution & Isolation
-- Mode: <read-only | isolated worktree/branch | output-only to <dir>>
+- Mode: <read-only | isolated worktree | output-only to <dir>>
 - Stop condition: If blocked or the same error repeats twice, stop and report the exact blocker rather than guessing.
 
 ### Verification
 - Run before finishing: `<exact test/lint/schema command, or "read-only: cite exact file paths and line numbers">`
 
 ### Return Format
-- Save full verbose output (if any) to: `<artifact path>`
+- For authorized writers only, save bulky sanitized evidence to `<unique artifact path>`. Readers return inline evidence.
 - Reply with:
   1. Status (`done` | `blocked`)
   2. Concise summary (max 10 lines)
-  3. Files changed or inspected + exact verification output
+  3. Files changed or inspected + verification results
 ```
 
 ---
 
 ## 2. Independent Verifier / Critic Brief Template (L4)
 
-Give the verifier a **fresh context** (do not copy the author's chain-of-thought; pass only the spec, diff/artifact, and checks):
+Give the verifier a **fresh context** (pass only the spec, diff/artifact, and checks):
 
 ```markdown
 ### Role
@@ -66,17 +66,17 @@ Independent verifier. Assume the implementation may contain subtle bugs, missed 
 
 ## 3. L5 Peer-to-Peer Swarm Confirmation Prompt
 
-When a task genuinely justifies L5 (tightly coupled parallel workstreams requiring live negotiation) and the user has not already explicitly invoked `/swarm`, ask once with a concrete breakdown:
+When a task genuinely justifies L5 (tightly coupled parallel workstreams requiring live negotiation) and the user has not already authorized peer coordination, ask once with a concrete breakdown:
 
 ```markdown
 This task has tightly coupled parallel streams that would benefit from a peer-to-peer swarm (L5) rather than hub-and-spoke subagents:
 - **Why L5:** <what workers must negotiate mid-flight>
 - **Proposed roster:** <2–4 scoped workers + ownership boundaries>
-- **Isolation:** <separate worktrees / shared branches>
+- **Isolation:** <separate worktrees / disjoint outputs>
 - **Verification gate:** <tests/checks run before merge>
-- **Tradeoff:** Higher token usage (~5×–15×) vs. faster coupled iteration.
+- **Tradeoff:** Extra coordination costs and expected benefit for this task.
 
-Proceed with L5 swarm, or keep it at L3 (hub-and-spoke subagents)?
+Use L5 peers or L3 coordinated workers? This choice covers coordination only.
 ```
 
 ---

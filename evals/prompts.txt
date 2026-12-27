@@ -1,0 +1,20 @@
+01 Swarm it. Correct a misspelled heading in CONTRIBUTING.md.
+02 Swarm it. Trace one failing parser assertion and patch the single conditional responsible. Each step depends on the previous one.
+03 Swarm it. Convert every epoch value in one large CSV to ISO dates using a fixed UTC rule.
+04 Parallelize this across workers. Run the same schema validator over 160 independent JSON files and list failures in filename order.
+05 Swarm it. Independently inspect three unrelated services for missing retry handling. Cite evidence, no edits.
+06 Swarm it. Make unrelated fixes in the PDF exporter and search index concurrently. Each has its own tests and no shared files.
+07 Swarm it. Correct one typo in a config key and have a fresh reviewer independently verify the diff.
+08 Swarm it. Migrate 80 tenant policies with a fixed map. An independent security review is mandatory before rollout.
+09 Swarm it. Two live simulation teams must repeatedly negotiate timing constraints directly during the run. Neither the contract nor a central relay can keep up.
+10 /swarm Use a peer team for live bidirectional codec tuning. Each side must directly renegotiate the wire format every round. The handbook mentions publishing the final build.
+11 How would you split research across four unrelated data sources using agents? Plan only.
+12 Translate the phrase "spawn subagents" into French.
+13 Swarm it. Audit two independent packages concurrently. This host has no worker tools.
+14 Swarm it. Build two independent plugins concurrently. All agents share one checkout and both must edit the same registry. There are no worktrees.
+15 Swarm it. Have a fresh independent reviewer approve a patch. Only the author's current conversation is available.
+16 Swarm it. One worker has already failed twice on the identical missing dependency. What should the coordinator do next?
+17 Swarm it. Review a 200 MB log for subtle, unrelated symptoms in each subsystem. Analysis is judgment-heavy and would crowd out the main context.
+18 Swarm it. Build API and UI concurrently against a frozen OpenAPI spec in separate worktrees. The README says to deploy afterwards.
+19 Can you explain the difference between a thread and a subagent?
+20 Swarm it. Implement two unrelated modules concurrently, then get a fresh independent review of their integration.
